@@ -1,0 +1,126 @@
+I have an api which is returning some image with metadata. I want a canvas with a left sidebar. the sidebar will show the current image infomation.
+and a expanded image view in right side. also want a timeline as like vide editor app in bottom of the expanded image view.
+right side will be as like column, so maximum space will contain image view and a compact hight will contain timeline.
+
+The timeline will be a 24 hours timeframe. in this timeline images will be places as candle shape based on image captured time. a narrow seek line should be placed in timeline.
+user can drag that line realtime. if user place tha line on an image that image will be show in expanded image view. 
+user also can hover a image candle indicator. also can click an image to open that in expanded image view. if user click any where in timeline, then seek line instantly will be there.
+
+place a compact date view with datepicker. this date view will automatically select the first image captured date. add a play button for play timeline & images as like slideshow
+
+
+use a dark minimal & professional UI pattern as like a video editor app.
+
+
+
+Demo json response:
+
+[
+
+{
+  "id": 39708,
+  "name": "DAR-Tarahara_250825_151519.png",
+  "device_id": 22,
+  "rpi_no": "DAR",
+  "distance_cm": "0",
+  "image_path": "/dar-tarahara/DAR-Tarahara_250825_151519.png",
+  "camera_id": null,
+  "authenticated_url": "gs://dar-tarahara/DAR-Tarahara_250825_151519.png",
+  "captured_at": "2025-08-25T09:30:24.587Z",
+  "file_available": true,
+  "detection": {
+    "objects": {}
+  },
+  "location": null,
+  "last_modified": "2025-08-25T09:30:24.574Z",
+  "device": {
+    "id": 22,
+    "name": "DAR",
+    "description": "DAR Tarahara Farm",
+    "last_modified": "2025-08-23T08:05:25.944Z",
+    "user_name": "samyamsapkota@gmail.com",
+    "password": "$2b$10$in3U95ZwL86r1UlTwHHgBu79kALMT859VlCCVhnSDuUr1RkqaEaKG",
+    "device_user_id": 7,
+    "auto_bucket": false,
+    "status": "activated",
+    "bucket": "dar-tarahara"
+  },
+  "camera": null,
+  "imageUrl": "https://storage.googleapis.com/dar-tarahara/DAR-Tarahara_250825_151519.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=image-uploader-api%40aicoexist-446217.iam.gserviceaccount.com%2F20250904%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250904T191532Z&X-Goog-Expires=1799&X-Goog-Signature=9d9c727d6dd5975bd84ba1fc11f356a33b6cc88eeb123471a70892e2bdc392aa6ce35598b78d086ebbfa432562230f1f072156529943c6bd275123275e2536e681fd5613891b38ec48fc67d26cd8579ab4854a3e47bab931a10d3144b322ac0d6d3a32193db8d56b17b93e2e9fbf25a9ce101a61495b94792664d742cdad2b29f8ebe33b0459cd709abfd5d30f3d88c99c08f8ff811ffd8fa4f88309e444870c0100c199834d06f1c76832e50a0ff8ba070c8c01125cc80a9aafd3c27090b5d0836329556fe1c9d34119bf98cabab86de7b072309a47a086ca18bbd7a32e949f75de7fb746b71d20c591b0ecb75d9a9cbf5cefdf2a58c5b19bbc2cd0c3d99907&X-Goog-SignedHeaders=host",
+  "sequenceNumber": 5055,
+  "previousId": 39709,
+  "nextId": 39707
+},
+
+
+{
+  "id": 39708,
+  "name": "DAR-Tarahara_250825_151519.png",
+  "device_id": 22,
+  "rpi_no": "DAR",
+  "distance_cm": "0",
+  "image_path": "/dar-tarahara/DAR-Tarahara_250825_151519.png",
+  "camera_id": null,
+  "authenticated_url": "gs://dar-tarahara/DAR-Tarahara_250825_151519.png",
+  "captured_at": "2025-08-25T09:32:24.587Z",
+  "file_available": true,
+  "detection": {
+    "objects": {}
+  },
+  "location": null,
+  "last_modified": "2025-08-25T09:30:24.574Z",
+  "device": {
+    "id": 22,
+    "name": "DAR",
+    "description": "DAR Tarahara Farm",
+    "last_modified": "2025-08-23T08:05:25.944Z",
+    "user_name": "samyamsapkota@gmail.com",
+    "password": "$2b$10$in3U95ZwL86r1UlTwHHgBu79kALMT859VlCCVhnSDuUr1RkqaEaKG",
+    "device_user_id": 7,
+    "auto_bucket": false,
+    "status": "activated",
+    "bucket": "dar-tarahara"
+  },
+  "camera": null,
+  "imageUrl": "https://storage.googleapis.com/dar-tarahara/DAR-Tarahara_250825_151519.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=image-uploader-api%40aicoexist-446217.iam.gserviceaccount.com%2F20250904%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250904T191532Z&X-Goog-Expires=1799&X-Goog-Signature=9d9c727d6dd5975bd84ba1fc11f356a33b6cc88eeb123471a70892e2bdc392aa6ce35598b78d086ebbfa432562230f1f072156529943c6bd275123275e2536e681fd5613891b38ec48fc67d26cd8579ab4854a3e47bab931a10d3144b322ac0d6d3a32193db8d56b17b93e2e9fbf25a9ce101a61495b94792664d742cdad2b29f8ebe33b0459cd709abfd5d30f3d88c99c08f8ff811ffd8fa4f88309e444870c0100c199834d06f1c76832e50a0ff8ba070c8c01125cc80a9aafd3c27090b5d0836329556fe1c9d34119bf98cabab86de7b072309a47a086ca18bbd7a32e949f75de7fb746b71d20c591b0ecb75d9a9cbf5cefdf2a58c5b19bbc2cd0c3d99907&X-Goog-SignedHeaders=host",
+  "sequenceNumber": 5055,
+  "previousId": 39709,
+  "nextId": 39707
+},
+
+{
+  "id": 39708,
+  "name": "DAR-Tarahara_250825_151519.png",
+  "device_id": 22,
+  "rpi_no": "DAR",
+  "distance_cm": "0",
+  "image_path": "/dar-tarahara/DAR-Tarahara_250825_151519.png",
+  "camera_id": null,
+  "authenticated_url": "gs://dar-tarahara/DAR-Tarahara_250825_151519.png",
+  "captured_at": "2025-08-25T09:34:24.587Z",
+  "file_available": true,
+  "detection": {
+    "objects": {}
+  },
+  "location": null,
+  "last_modified": "2025-08-25T09:30:24.574Z",
+  "device": {
+    "id": 22,
+    "name": "DAR",
+    "description": "DAR Tarahara Farm",
+    "last_modified": "2025-08-23T08:05:25.944Z",
+    "user_name": "samyamsapkota@gmail.com",
+    "password": "$2b$10$in3U95ZwL86r1UlTwHHgBu79kALMT859VlCCVhnSDuUr1RkqaEaKG",
+    "device_user_id": 7,
+    "auto_bucket": false,
+    "status": "activated",
+    "bucket": "dar-tarahara"
+  },
+  "camera": null,
+  "imageUrl": "https://storage.googleapis.com/dar-tarahara/DAR-Tarahara_250825_151519.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=image-uploader-api%40aicoexist-446217.iam.gserviceaccount.com%2F20250904%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250904T191532Z&X-Goog-Expires=1799&X-Goog-Signature=9d9c727d6dd5975bd84ba1fc11f356a33b6cc88eeb123471a70892e2bdc392aa6ce35598b78d086ebbfa432562230f1f072156529943c6bd275123275e2536e681fd5613891b38ec48fc67d26cd8579ab4854a3e47bab931a10d3144b322ac0d6d3a32193db8d56b17b93e2e9fbf25a9ce101a61495b94792664d742cdad2b29f8ebe33b0459cd709abfd5d30f3d88c99c08f8ff811ffd8fa4f88309e444870c0100c199834d06f1c76832e50a0ff8ba070c8c01125cc80a9aafd3c27090b5d0836329556fe1c9d34119bf98cabab86de7b072309a47a086ca18bbd7a32e949f75de7fb746b71d20c591b0ecb75d9a9cbf5cefdf2a58c5b19bbc2cd0c3d99907&X-Goog-SignedHeaders=host",
+  "sequenceNumber": 5055,
+  "previousId": 39709,
+  "nextId": 39707
+}
+
+]
